@@ -19,6 +19,7 @@
   - ICIC 2025
 
 - Journal Reviewer
+  - IEEE TPAMI
   - IEEE TCSVT
   - IEEE TCE
   - ACM TOMM
